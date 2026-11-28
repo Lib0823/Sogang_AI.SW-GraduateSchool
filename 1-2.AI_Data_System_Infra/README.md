@@ -47,7 +47,8 @@ Architecture) 슬라이드를 2주차에 이어서 마치고, 3주차에 RAID로
 중간고사는 계획서(8주차)보다 앞당겨 7주차에 치렀고, 계획서상 3주차였던 파일 시스템은 8주차에
 시작해 10주차까지 이어갔습니다(OSTEP Ch.40 *File System Implementation*). 10주차에는 계획서상
 6주차였던 데이터베이스 I(데이터 저장 구조와 인덱싱)도 함께 다루었습니다. 11주차에는 강의자료 7번
-*AI Datacenter: Disaggregated Compute & Storage*로 AI 데이터센터와 disaggregation을 다루었습니다.
+*AI Datacenter: Disaggregated Compute & Storage*로 AI 데이터센터와 disaggregation을 다루었고, 12주차에는
+같은 자료의 1~21페이지(Part I Storage Disaggregation, Part II Checkpointing)를 수업 내용 중심으로 더 자세히 다루었습니다.
 
 | 주차 | 주제 | 정리 |
 |------|------|------|
@@ -62,7 +63,7 @@ Architecture) 슬라이드를 2주차에 이어서 마치고, 3주차에 RAID로
 | 09 | [File System (2) — Superblock, inode, Indexed Allocation, Directory](./09-inode-directory.md) *(계획서: 데이터베이스 III — 로깅 및 복구 시스템)* | 완료 (inode 위치·sector 계산, direct/indirect 최대 파일 크기, 디렉터리 엔트리와 unlink·포렌식, Linear list vs HTree, ext4 rec_len, metadata-intensive 연산과 AI 학습·HPC 병목, Crash Consistency) |
 | 10 | [File System Implementation & Database Storage](./10-file-system-database.md) *(계획서: 클라우드 스토리지 I — SAN 및 네트워크 스토리지)* | 완료 (Access Methods I/O 타임라인(open/create/write/read), Caching·Write Buffering·Page Cache, 크래시 시나리오와 쓰기 순서, 저널링 모드, 고정/가변 길이 레코드·Slotted Page, 단일/다단계 인덱스 계산, B+ tree vs LSM-tree) |
 | 11 | [AI Data Centers and Disaggregated Architecture](./11-ai-data-center-architecture.md) *(계획서: 클라우드 스토리지 II — 분산·빅데이터 스토리지)* | 완료 (AI DC vs 전통 DC·3개 fabric, Resource stranding, Latency budget, Frontier·Lustre, DAS/SAN/NAS/NVMe-oF·GDS·Storage tiering, Checkpoint 크기와 Young/Daly 공식, CXL memory pooling, Prefill/Decode 분리·KV cache pool) |
-| 12 | AI 데이터 시스템: VectorDB와 대규모 임베딩 검색 | 예정 |
+| 12 | [AI Datacenter & Disaggregated Architecture (강의자료 7번 p.1–21)](./12-ai-data-center-disaggregated-architecture.md) *(계획서: AI 데이터 시스템 — VectorDB와 대규모 임베딩 검색)* | 완료 (Lustre 내부 RAID 6 (8+2)·full-stripe write, 큐잉 관점의 병목, DMA/RDMA/RoCE·cudaMemcpy 경로 vs GDS, DPU(BlueField·DOCA), HW vs SW failure, 8B 모델 checkpoint 예시, 로컬 NVMe P/E 수명, 인터커넥트 비교) |
 | 13 | LLM 데이터 시스템: RAG와 VectorDB | 예정 |
 | 14 | LLM 서빙 시스템: KV Cache와 AI 메모리/스토리지 | 예정 |
 | 15 | Cloud AI Infrastructure 및 최신 AI 데이터센터 기술 | 예정 |
