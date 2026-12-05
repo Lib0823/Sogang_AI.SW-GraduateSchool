@@ -49,6 +49,7 @@ Architecture) 슬라이드를 2주차에 이어서 마치고, 3주차에 RAID로
 6주차였던 데이터베이스 I(데이터 저장 구조와 인덱싱)도 함께 다루었습니다. 11주차에는 강의자료 7번
 *AI Datacenter: Disaggregated Compute & Storage*로 AI 데이터센터와 disaggregation을 다루었고, 12주차에는
 같은 자료의 1~21페이지(Part I Storage Disaggregation, Part II Checkpointing)를 수업 내용 중심으로 더 자세히 다루었습니다.
+13주차에는 강의자료 9번(*AI Datacenter NFS*)과 10번(*KV Cache Storage*)의 Part 1~2를 다루었습니다(10번 Part 3~5는 예습 정리).
 
 | 주차 | 주제 | 정리 |
 |------|------|------|
@@ -64,7 +65,7 @@ Architecture) 슬라이드를 2주차에 이어서 마치고, 3주차에 RAID로
 | 10 | [File System Implementation & Database Storage](./10-file-system-database.md) *(계획서: 클라우드 스토리지 I — SAN 및 네트워크 스토리지)* | 완료 (Access Methods I/O 타임라인(open/create/write/read), Caching·Write Buffering·Page Cache, 크래시 시나리오와 쓰기 순서, 저널링 모드, 고정/가변 길이 레코드·Slotted Page, 단일/다단계 인덱스 계산, B+ tree vs LSM-tree) |
 | 11 | [AI Data Centers and Disaggregated Architecture](./11-ai-data-center-architecture.md) *(계획서: 클라우드 스토리지 II — 분산·빅데이터 스토리지)* | 완료 (AI DC vs 전통 DC·3개 fabric, Resource stranding, Latency budget, Frontier·Lustre, DAS/SAN/NAS/NVMe-oF·GDS·Storage tiering, Checkpoint 크기와 Young/Daly 공식, CXL memory pooling, Prefill/Decode 분리·KV cache pool) |
 | 12 | [AI Datacenter & Disaggregated Architecture (강의자료 7번 p.1–21)](./12-ai-data-center-disaggregated-architecture.md) *(계획서: AI 데이터 시스템 — VectorDB와 대규모 임베딩 검색)* | 완료 (Lustre 내부 RAID 6 (8+2)·full-stripe write, 큐잉 관점의 병목, DMA/RDMA/RoCE·cudaMemcpy 경로 vs GDS, DPU(BlueField·DOCA), HW vs SW failure, 8B 모델 checkpoint 예시, 로컬 NVMe P/E 수명, 인터커넥트 비교) |
-| 13 | LLM 데이터 시스템: RAG와 VectorDB | 예정 |
+| 13 | [NAS/NFS와 KV Cache Storage (강의자료 9·10번)](./13-ai-data-center-nfs-kv-cache.md) *(계획서: LLM 데이터 시스템 — RAG와 VectorDB)* | 완료 (DAS/NAS/SAN 비교, NFS 설계: VFS·RPC·멱등성·Stateless·NFSv2→v4.1, pNFS/Lustre/Ceph 메타데이터, N-N vs N-1 체크포인트, Prefill/Decode와 KV cache 크기 계산, RAG와 KV cache, G1~G4·G3.5와 NVIDIA CMX, DOCA Memos·NIXL) |
 | 14 | LLM 서빙 시스템: KV Cache와 AI 메모리/스토리지 | 예정 |
 | 15 | Cloud AI Infrastructure 및 최신 AI 데이터센터 기술 | 예정 |
 | 16 | 《학기말고사》 | — |
