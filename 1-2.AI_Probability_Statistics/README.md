@@ -50,6 +50,7 @@ Sum/Product rule과 베이즈 정리(계획서상 4주차)를 1~3주차에 걸�
 중간시험 이후 9주차부터는 Murphy의 *Probabilistic Machine Learning: An Introduction*
 (PML1) Chapter 2를 교재로 진행했고, 11주차 확률변수 변환은 Pishro-Nik의
 *Introduction to Probability, Statistics and Random Processes* Ch.4–6을 참고했습니다.
+15주차에는 PML1 Ch.3.2–3.3(다변량 가우시안, Linear Gaussian System)과 Ch.4.2(MLE)를 다루었습니다.
 
 | 주차 | 주제 | 정리 |
 |------|------|------|
@@ -67,7 +68,7 @@ Sum/Product rule과 베이즈 정리(계획서상 4주차)를 1~3주차에 걸�
 | 12 | Parameter estimation | 예정 |
 | 13 | Parameter estimation II | 예정 |
 | 14 | Random Process | 예정 |
-| 15 | Markov Process | 예정 |
+| 15 | [MVN Marginal/Conditional, Linear Gaussian System, MLE (PML1 3.2–3.3, 4.2)](./15-multivariate-linear-mle.md) *(계획서: Markov Process)* | 완료 |
 | 16 | 《기말 시험》 | — |
 
 <br/>
