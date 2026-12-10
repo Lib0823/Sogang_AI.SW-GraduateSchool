@@ -50,7 +50,8 @@ Sum/Product rule과 베이즈 정리(계획서상 4주차)를 1~3주차에 걸�
 중간시험 이후 9주차부터는 Murphy의 *Probabilistic Machine Learning: An Introduction*
 (PML1) Chapter 2를 교재로 진행했고, 11주차 확률변수 변환은 Pishro-Nik의
 *Introduction to Probability, Statistics and Random Processes* Ch.4–6을 참고했습니다.
-15주차에는 PML1 Ch.3.2–3.3(다변량 가우시안, Linear Gaussian System)과 Ch.4.2(MLE)를 다루었습니다.
+12주차부터는 다시 PML1으로 돌아가 Ch.3.1(공분산·상관), Ch.2.8(변수 변환), Ch.3.2–3.3(다변량 가우시안,
+Linear Gaussian System), Ch.3.6(Bayesian Network)을 다루었고, 15주차에는 Ch.4.2(MLE)까지 진행했습니다.
 
 | 주차 | 주제 | 정리 |
 |------|------|------|
@@ -65,8 +66,8 @@ Sum/Product rule과 베이즈 정리(계획서상 4주차)를 1~3주차에 걸�
 | 09 | [확률변수, 평균·분산, 베이즈 룰, Bernoulli/Binomial (PML1 2.1–2.4)](./09-random-variables-and-moments.md) *(계획서: Transformation of random variables)* | 완료 |
 | 10 | [Odds, Categorical/Softmax, Gaussian, 여러 분포, 확률변수 변환 (PML1 2.4.3–2.8)](./10-odds-softmax-gaussian-transform.md) *(계획서: Bayesian Statistics)* | 완료 |
 | 11 | [Transformation of Random Variables — 선형 변환, Convolution, Jacobian, 다변량 가우시안](./11-transformation-of-random-variables.md) *(계획서: MLE, MAP, NLL, KL Divergence, Entropy, Cross Entropy)* | 완료 |
-| 12 | Parameter estimation | 예정 |
-| 13 | Parameter estimation II | 예정 |
+| 12 | [Covariance, Correlation, 랜덤 벡터의 선형 변환, Rotation matrix (PML1 3.1, 2.8)](./12-covariance-correlation.md) *(계획서: Parameter estimation)* | 완료 |
+| 13 | [MVN, Mahalanobis distance, 확률변수 변환, Marginal/Conditional, Bayesian Network (PML1 2.8, 3.1–3.3, 3.6)](./13-mvn-bayesian-network.md) *(계획서: Parameter estimation II)* | 완료 |
 | 14 | Random Process | 예정 |
 | 15 | [MVN Marginal/Conditional, Linear Gaussian System, MLE (PML1 3.2–3.3, 4.2)](./15-multivariate-linear-mle.md) *(계획서: Markov Process)* | 완료 |
 | 16 | 《기말 시험》 | — |
