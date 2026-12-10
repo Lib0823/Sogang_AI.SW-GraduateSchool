@@ -81,5 +81,5 @@ Linear Gaussian System), Ch.3.6(Bayesian Network)을 다루었고, 15주차에�
 |------|------|------|
 | 시험 대비 | [중간시험 2시간 압축판](./midterm-2h-crash-course.md) | 2023·2025 기출 교차 분석. 유형별 7개 섹션, 기출 21문항 해설 |
 | 시험 대비 | [중간시험 완성 가이드](./midterm-study-guide.md) | 심화판. 블록 0~10 단일 파일, 기출·연습 24문항 + 접이식 해설 |
-| 시험 대비 | [기말시험 6시간 학습 자료 (PDF)](./final-6h-study-guide.pdf) | 9~15주차. 수업 중 출제 예고 기반 블록 0~7, 블록별 연습 + 모의고사 10문항 해설 |
-| 시험 대비 | [기말시험 A4 치트시트 (PDF)](./final-a4-cheat-sheet.pdf) | 앞뒤 2페이지. 유도 답안 템플릿(MLE·변환·Jacobian·Rotation) + 공식 22개 섹션 |
+| 시험 대비 | [기말시험 2시간 학습 자료 (PDF)](./final-2h-study-guide.pdf) | A4 치트시트 활용 연습. 필수 90분(문제 찾기, Gaussian·Bernoulli MLE, 상관계수·Odds·Gini/Entropy) + 선택(증명·Markov, 실전 리허설 5문항), 정답 포함 |
+| 시험 대비 | [기말시험 A4 치트시트 (PDF)](./final-a4-cheat-sheet.pdf) | 앞뒤 2페이지, 빈칸 채우기 답안지 형식(계산기 없음). 문제 찾기 표 + 핵심 8개(Gaussian·Bernoulli MLE, 기댓값·불편추정량, Markov·MCMC, 공분산·상관계수, Odds ratio, Entropy·Gini, 분포 표)의 옮겨 쓸 답안과 숫자 칸 |
