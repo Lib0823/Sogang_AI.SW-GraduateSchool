@@ -50,6 +50,8 @@ Architecture) 슬라이드를 2주차에 이어서 마치고, 3주차에 RAID로
 *AI Datacenter: Disaggregated Compute & Storage*로 AI 데이터센터와 disaggregation을 다루었고, 12주차에는
 같은 자료의 1~21페이지(Part I Storage Disaggregation, Part II Checkpointing)를 수업 내용 중심으로 더 자세히 다루었습니다.
 13주차에는 강의자료 9번(*AI Datacenter NFS*)과 10번(*KV Cache Storage*)의 Part 1~2를 다루었습니다(10번 Part 3~5는 예습 정리).
+14주차에는 강의자료 10번(*KV Cache Storage*)과 11번(*VectorDB and Beyond*)을 다루었고, 12번(*GPUDirect*)은
+기말 범위 밖이라 노트 끝에 간단히 정리했습니다.
 
 | 주차 | 주제 | 정리 |
 |------|------|------|
@@ -66,7 +68,7 @@ Architecture) 슬라이드를 2주차에 이어서 마치고, 3주차에 RAID로
 | 11 | [AI Data Centers and Disaggregated Architecture](./11-ai-data-center-architecture.md) *(계획서: 클라우드 스토리지 II — 분산·빅데이터 스토리지)* | 완료 (AI DC vs 전통 DC·3개 fabric, Resource stranding, Latency budget, Frontier·Lustre, DAS/SAN/NAS/NVMe-oF·GDS·Storage tiering, Checkpoint 크기와 Young/Daly 공식, CXL memory pooling, Prefill/Decode 분리·KV cache pool) |
 | 12 | [AI Datacenter & Disaggregated Architecture (강의자료 7번 p.1–21)](./12-ai-data-center-disaggregated-architecture.md) *(계획서: AI 데이터 시스템 — VectorDB와 대규모 임베딩 검색)* | 완료 (Lustre 내부 RAID 6 (8+2)·full-stripe write, 큐잉 관점의 병목, DMA/RDMA/RoCE·cudaMemcpy 경로 vs GDS, DPU(BlueField·DOCA), HW vs SW failure, 8B 모델 checkpoint 예시, 로컬 NVMe P/E 수명, 인터커넥트 비교) |
 | 13 | [NAS/NFS와 KV Cache Storage (강의자료 9·10번)](./13-ai-data-center-nfs-kv-cache.md) *(계획서: LLM 데이터 시스템 — RAG와 VectorDB)* | 완료 (DAS/NAS/SAN 비교, NFS 설계: VFS·RPC·멱등성·Stateless·NFSv2→v4.1, pNFS/Lustre/Ceph 메타데이터, N-N vs N-1 체크포인트, Prefill/Decode와 KV cache 크기 계산, RAG와 KV cache, G1~G4·G3.5와 NVIDIA CMX, DOCA Memos·NIXL) |
-| 14 | LLM 서빙 시스템: KV Cache와 AI 메모리/스토리지 | 예정 |
+| 14 | [KV Cache Storage와 VectorDB and Beyond (강의자료 10·11번)](./14-kv-cache-storage-vector-db.md) *(계획서: LLM 서빙 시스템 — KV Cache와 AI 메모리/스토리지)* | 완료 (Prefill/Decode와 서빙 스케줄링(admission control·continuous batching·preemption), KV cache 크기 계산, MoE expert offloading, Block-level I/O trace, G1~G4·G3.5와 ICMS→CMX, DOCA Memos·BlueField-4·NIXL, RAG 파이프라인과 비용, 거리 척도·ANN 계열·Milvus, HNSW 빌드·검색·파라미터·메모리 한계, DiskANN, 필터·Hybrid·Re-rank, Knowledge Graph·GraphRAG, LMCache, GPUDirect(강의자료 12번, 기말 범위 외) 간단 정리) |
 | 15 | Cloud AI Infrastructure 및 최신 AI 데이터센터 기술 | 예정 |
 | 16 | 《학기말고사》 | — |
 
@@ -77,3 +79,4 @@ Architecture) 슬라이드를 2주차에 이어서 마치고, 3주차에 RAID로
 | 구분 | 문서 | 비고 |
 |------|------|------|
 | 시험 대비 | [중간고사 출제 유형별 학습 가이드](./midterm-study-guide.md) | 1~6주차 범위. 교수님 공지 출제 유형(T/F, HDD 계산, HDD 최적화, RAID 비교, SSD 구조, FTL 주소 변환) 기준 약 3시간. 강의자료 4종 대조 + 핵심 슬라이드 이미지 26장, 한국어 계산 문제, FTL trace 문제, 서술형 질문 20개, T/F 60문항 |
+| 시험 대비 | [기말고사 학습 가이드 (PDF)](./final-exam-study-guide.pdf) | 8~14주차 범위(강의자료 5~11번, 12번 GPUDirect 제외). 교수님 「기말고사-26 시험범위 및 샘플문제」 기준 약 8시간. 71쪽: 영어 문제 독해 키트, 챕터 7개(File System · DB Storage · Disaggregation/Checkpointing · SAN/NVMe-oF · NAS/NFS · KV Cache · VectorDB)별 핵심 문장 해석과 계산, T/F 190문항, 서술형 예상 문제 51개, 영어 모의고사(84점)와 한국어 해설, 2쪽 치트시트, 영어 용어집 |
