@@ -1,6 +1,7 @@
 # 딥러닝기초 13주차 — 생성 모델(Image): Manifold, Explicit Density, AutoEncoder, VAE, GAN
 
 > 강의자료: Lecture 12 *Generative Models (Image): VAE, GAN, Diffusion* (1~44p)
+> 강의일: 2026.11.30 (월)
 > 범위: 생성 모델 개요 → Manifold Hypothesis → Explicit Density Model(PixelRNN/PixelCNN) → AutoEncoder → VAE → GAN 기본 구조
 > Conditional GAN, CycleGAN, StyleGAN, Diffusion은 14주차에서 이어서 다룸
 
@@ -180,7 +181,7 @@ $$
 | 이미지 | 같은 이미지 | 차원 축소, 대표 특징 추출 (검색/retrieval) |
 | noise 낀 이미지 | 깨끗한 이미지 | 화질 개선 (Denoising) |
 | 저해상도 이미지 | 고해상도 이미지 | Super-Resolution |
-| 이미지 | segmentation 결과 | Image Segmentation (8주차 encoder-decoder 구조와 동일) |
+| 이미지 | segmentation 결과 | Image Segmentation (9주차 encoder-decoder 구조와 동일) |
 
 - 요즘은 encoder/decoder 대부분 FC 대신 **convolution**을 씀
 

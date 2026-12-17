@@ -1,6 +1,7 @@
 # 딥러닝기초 14주차 — 조건부 GAN·StyleGAN과 Diffusion / Stable Diffusion
 
 > 강의자료: Lecture 12 Generative Models (Image) — VAE, GAN, Diffusion 후반부 (Conditional GAN ~ Concluding Remarks, CLIP 참고자료)
+> 강의일: 2026.12.07 (월)
 
 ---
 

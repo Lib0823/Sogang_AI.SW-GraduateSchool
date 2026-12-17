@@ -1,6 +1,7 @@
 # 딥러닝기초 9주차 — CNN 복습 · 변형 합성곱 · Object Detection · Segmentation · Pose Estimation
 
 > 강의자료: Lecture 8 *Convolutional Neural Networks & Object Detection/Segmentation* (후반부, p.32~79)
+> 강의일: 2026.11.02 (월)
 > 8주차와 같은 강의자료의 뒷부분임. CNN 기초는 8주차 노트에서 다뤘으므로 여기서는 짧게 복습만 함
 
 ---

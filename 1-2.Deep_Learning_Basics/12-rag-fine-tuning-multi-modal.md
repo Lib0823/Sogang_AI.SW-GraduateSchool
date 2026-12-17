@@ -1,7 +1,7 @@
 # 딥러닝기초 12주차: LLM 학습 방식(Encoder/Decoder/Enc-Dec), RAG·Fine-Tuning·Prompt Engineering, 멀티모달 LLM, LLM의 한계
 
 > 강의자료: Lecture 11 Generative Models (Text) : LLM, 후반부(약 p.40~120)
-> 강의일: 2026.12.17 (목)
+> 강의일: 2026.11.23 (월)
 > 11주차(LLM 개요, Decoder-Only/GPT 구조, 토큰·컨텍스트)와 이어지는 내용임. 겹치는 부분은 짧게만 정리함.
 
 ---

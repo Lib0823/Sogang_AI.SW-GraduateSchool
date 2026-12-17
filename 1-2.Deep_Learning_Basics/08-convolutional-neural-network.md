@@ -1,6 +1,6 @@
 # 딥러닝기초 8주차 — Convolutional Neural Network 기초와 CNN Architectures
 
-> 강의일: 2026.12.16 (수) / 강의자료: Lecture 8 *Convolutional Neural Networks & Object Detection/Segmentation* 중 0~3장 (p.1~39)
+> 강의일: 2026.10.26 (월) / 강의자료: Lecture 8 *Convolutional Neural Networks & Object Detection/Segmentation* 중 0~3장 (p.1~39)
 > 범위: Computer Vision Tasks → Fully Connected Layer의 한계 → Convolution / Pooling / CNN 구조 → 대표 CNN Architectures (LeNet-5, AlexNet, VGG-16, ResNet, InternImage)
 > Object Detection·Segmentation(4~7장)은 9주차에서 다룸
 

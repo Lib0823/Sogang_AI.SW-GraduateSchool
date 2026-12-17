@@ -1,6 +1,6 @@
 # 딥러닝 기초 11주차 — Generative Models (Text): LLM ①
 
-> 강의일: 2026.12.17 (목) · 강의자료: Lecture 11 *Generative Models (Text): LLM* (p.1~49 범위)
+> 강의일: 2026.11.16 (월) · 강의자료: Lecture 11 *Generative Models (Text): LLM* (p.1~49 범위)
 > 범위: LLM 개요 · 언어 모델의 역사 · LLM의 기준과 분류 · LLM 구조(Decoder-Only / Encoder-Only / Encoder-Decoder) · GPT · Hallucination · 대화와 토큰 증가
 > 12주차에서 이어지는 내용: Enhancing LLM Response (RAG, Fine-Tuning, Prompt Engineering), 응용 분야, Multi-Modal LLM
 

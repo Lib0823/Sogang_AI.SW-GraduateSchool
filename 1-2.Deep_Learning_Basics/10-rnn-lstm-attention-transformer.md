@@ -1,7 +1,7 @@
 # 딥러닝기초 10주차: RNN · LSTM · Attention · Transformer
 
 > 강의자료: Lecture 10 *Recurrent Neural Network & LSTM, Attention & Transformer*
-> 강의일: 2026.12.17 (목)
+> 강의일: 2026.11.09 (월)
 
 ## 0. 이번 주 흐름 한눈에 보기
 

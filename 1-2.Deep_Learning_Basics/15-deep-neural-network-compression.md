@@ -1,6 +1,7 @@
 # 딥러닝기초 15주차 — Deep Neural Network Compression (경량화)
 
 > 강의자료: Lecture 13 Deep Neural Network Compression
+> 강의일: 2026.12.14 (월)
 > 주제: 경량화 필요성, Network Pruning, Sparse Representation, Bit Precision(Quantization·Binarization), Knowledge Distillation, NAS
 
 ---
