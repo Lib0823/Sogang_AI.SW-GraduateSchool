@@ -47,6 +47,11 @@ Lecture 4 전체와 5주차 주제인 Lecture 5(Training Neural Networks, Part 1
 Lecture 6(Training Neural Networks, Part 2) 후반부와 7주차 주제인 Lecture 7
 (Self-supervised Learning) 전체를 함께 다뤘습니다.
 
+8주차 이후에는 강의자료 하나를 두 노트에 나눠 정리한 경우가 있습니다. Lecture 8
+(CNN & Object Detection/Segmentation)은 08·09 노트, Lecture 11(LLM)은 11·12 노트,
+Lecture 12(VAE, GAN, Diffusion)는 13·14 노트에 있습니다. 8주차는 강의계획서상 중간 시험
+주차이지만, 이 목록에서는 Lecture 8 전반부 노트가 08번을 씁니다.
+
 | 주차 | 주제 | 정리 |
 |------|------|------|
 | 01 | [인공 지능과 기계 학습 소개](./01-ai-and-machine-learning.md) | 완료 |
@@ -56,14 +61,14 @@ Lecture 6(Training Neural Networks, Part 2) 후반부와 7주차 주제인 Lectu
 | 05 | Training Neural Network 1 | [04 노트](./04-backpropagation-and-training.md) Part B에 포함 |
 | 06 | [Fancier Optimization, Regularization, Transfer Learning](./06-optimization-and-self-supervised-learning.md) | 완료 (SGD의 문제점, Momentum/Nesterov/AdaGrad/RMSProp/Adam, Dropout, Data Augmentation, Transfer Learning 포함) |
 | 07 | Self-Supervised Learning (자기 지도 학습) | [06 노트](./06-optimization-and-self-supervised-learning.md) 후반부에 포함 (Pretext Task, Contrastive Learning, NLP SSL) |
-| 08 | 《중간 시험》 | — |
-| 09 | CNN (Convolutional Neural Network) 개념 및 구조 | 예정 |
-| 10 | RNN & LSTM, Attention & Transformer | 예정 |
-| 11 | Text 생성 AI (Large Language Model) - 1 | 예정 |
-| 12 | Text 생성 AI (Large Language Model) - 2 | 예정 |
-| 13 | Image 생성 AI (GAN/Diffusion 기반 모델) - 1 | 예정 |
-| 14 | Image 생성 AI (GAN/Diffusion 기반 모델) - 2 | 예정 |
-| 15 | Deep Neural Network 경량화 | 예정 |
+| 08 | [CNN 기초와 CNN Architectures](./08-convolutional-neural-network.md) *(계획서: 《중간 시험》)* | 완료 (FC Layer의 한계, Convolution/Pooling, 출력 크기·파라미터 수 공식, Receptive Field, LeNet-5/AlexNet/VGG-16/ResNet/InternImage 포함) |
+| 09 | [Object Detection, Segmentation, Pose Estimation](./09-object-detection-segmentation.md) *(계획서: CNN 개념 및 구조)* | 완료 (CNN 복습, Deformable Convolution, IoU/mAP, R-CNN 계열, YOLO, DETR, Semantic/Instance Segmentation, Mask R-CNN, 기출 문제 풀이 포함) |
+| 10 | [RNN & LSTM, Attention & Transformer](./10-rnn-lstm-attention-transformer.md) | 완료 (Word Embedding, Long-Term Dependency, LSTM/GRU, Seq2Seq, Self-/Cross-Attention, Multi-Head Attention, Positional Encoding, ViT 포함) |
+| 11 | [Text 생성 AI (Large Language Model) - 1](./11-generative-models-llm.md) | 완료 (언어 모델의 역사, LLM의 기준과 분류, Decoder-Only/Encoder-Only/Encoder-Decoder 구조, GPT, Hallucination, 대화와 토큰 증가 포함) |
+| 12 | [Text 생성 AI (Large Language Model) - 2](./12-rag-fine-tuning-multi-modal.md) | 완료 (Pre-Training 방식 3가지, RAG, Fine-Tuning과 LoRA, Prompt Engineering과 CoT, Multi-Modal LLM, LLM의 한계 포함) |
+| 13 | [Image 생성 AI (GAN/Diffusion 기반 모델) - 1](./13-manifold-explicit-density-gan.md) | 완료 (Manifold Hypothesis, PixelRNN/PixelCNN, AutoEncoder, VAE와 Reparameterization Trick, GAN 포함) |
+| 14 | [Image 생성 AI (GAN/Diffusion 기반 모델) - 2](./14-vae-gan-diffusion.md) | 완료 (Conditional GAN, pix2pix, Cycle GAN, StyleGAN, Generative Model Trilemma, Diffusion/DDPM, Stable Diffusion, CLIP 포함) |
+| 15 | [Deep Neural Network 경량화](./15-deep-neural-network-compression.md) | 완료 (Pruning, Sparse Representation, Quantization/Binarization, Knowledge Distillation, NAS 포함) |
 | 16 | 《기말 시험》 | — |
 
 <br/>
